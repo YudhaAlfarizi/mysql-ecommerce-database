@@ -38,35 +38,26 @@ erDiagram
     MsProduct ||--o{ TrReview : diulas
     MsProduct ||--o{ TrCart : disimpan
     TrCustomer ||--o{ TrCart : memiliki
-    TrShop { varchar IDShop PK
-        varchar Name
-        varchar Owner
-        int isOfficial
-        varchar Address }
-    MsProduct { int IDProduct PK
+    TrShop { varchar IDShop PK }
+    MsProduct {
+        int IDProduct PK
         varchar IDShop FK
-        varchar Name
-        int Stock
-        int Price }
-    TrCustomer { int IDCustomer PK
-        varchar Name
-        varchar PhoneNumber
-        varchar Email }
-    TrTransaction { varchar IDTransaction PK
+    }
+    TrCustomer { int IDCustomer PK }
+    TrTransaction {
+        varchar IDTransaction PK
         int IDProduct FK
         int IDCustomer FK
-        datetime TransactionDate
-        int Qty
-        bigint TotalPrice
-        bit Done
-        varchar PaymentMethod }
-    TrReview { int IDReview PK
+    }
+    TrReview {
+        int IDReview PK
         int IDProduct FK
-        varchar Comment
-        int Star }
-    TrCart { int IDCart PK
+    }
+    TrCart {
+        int IDCart PK
         int IDProduct FK
-        int IDCustomer FK }
+        int IDCustomer FK
+    }
 ```
 
 <p align="center"><sub>🖱️ Diagram bisa digeser dan diperbesar · 🔑 PK = Primary Key · 🔗 FK = Foreign Key</sub></p>

@@ -667,5 +667,5 @@ Proyek ini melatih alur kerja database secara utuh, mulai dari memahami kebutuha
 ---
 
 <p align="center"><strong>Yudha Alfarizi</strong><br>Mathematics Graduate (UNP) | Data Enthusiast<br><a href="https://github.com/YudhaAlfarizi">github.com/YudhaAlfarizi</a></p>
-
+<p align="center"><strong>sponsored by<br></a></p>
 <p align="center"><img src="assets/codingstudio-logo.png" alt="Coding Studio" width="220"></p>
